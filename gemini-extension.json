@@ -1,0 +1,10 @@
+{
+  "name": "holdmark",
+  "version": "1.0.0",
+  "description": "Checked facts about online stores: whether a store delivers its orders and whether it refunds money, read from carriers and payment processors instead of from reviews.",
+  "mcpServers": {
+    "holdmark": {
+      "httpUrl": "https://holdmark.org/mcp"
+    }
+  }
+}
